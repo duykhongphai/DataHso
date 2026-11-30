@@ -66,6 +66,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1600,
+    "chinh": false,
+    "ten": "NVTT: Mua b\u00E1n",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 10,
+    "loiThoai": "1 Tham gia mua b\u00E1n ho\u1EB7c m\u1EDF gian h\u00E0ng \u1EDF Khu mua b\u00E1n",
+    "tomTat": "",
+    "huongDan": "Tham gia mua b\u00E1n ho\u1EB7c m\u1EDF gian h\u00E0ng \u1EDF Khu mua b\u00E1n",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1606,
     "chinh": false,
     "ten": "NVTT: Th\u1EED v\u1EADn may 2",
