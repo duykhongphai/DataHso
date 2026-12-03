@@ -79,6 +79,32 @@
   },
   {
     "trangThai": 0,
+    "id": 1603,
+    "chinh": false,
+    "ten": "NVTT: C\u01B0\u1EDDng ho\u00E1 2",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 12,
+    "loiThoai": "1 C\u01B0\u1EDDng h\u00F3a 1 m\u00F3n trang b\u1ECB l\u00EAn \u002B6",
+    "tomTat": "",
+    "huongDan": "C\u01B0\u1EDDng h\u00F3a 1 m\u00F3n trang b\u1ECB l\u00EAn \u002B6",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
+    "id": 1605,
+    "chinh": false,
+    "ten": "NVTT: Th\u1EED v\u1EADn may",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 13,
+    "loiThoai": "1 Tham gia v\u00F2ng xoay may m\u1EAFn vip",
+    "tomTat": "",
+    "huongDan": "Tham gia v\u00F2ng xoay may m\u1EAFn vip",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1606,
     "chinh": false,
     "ten": "NVTT: Th\u1EED v\u1EADn may 2",
@@ -140,6 +166,19 @@
     "loiThoai": "1 Chat k\u00EAnh th\u1EBF gi\u1EDBi",
     "tomTat": "",
     "huongDan": "Chat k\u00EAnh th\u1EBF gi\u1EDBi",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
+    "id": 1623,
+    "chinh": false,
+    "ten": "NVTT: Ch\u0103m ch\u1EC9",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 27,
+    "loiThoai": "1 Ho\u00E0n th\u00E0nh 3 nhi\u1EC7m v\u1EE5 h\u1EB1ng ng\u00E0y",
+    "tomTat": "",
+    "huongDan": "Ho\u00E0n th\u00E0nh 3 nhi\u1EC7m v\u1EE5 h\u1EB1ng ng\u00E0y",
     "mucTieu": []
   },
   {
