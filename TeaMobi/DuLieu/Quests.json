@@ -170,6 +170,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1622,
+    "chinh": false,
+    "ten": "NVTT: Kh\u00E1m ph\u00E1",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 26,
+    "loiThoai": "1 Tham gia m\u00EA cung 1 l\u1EA7n",
+    "tomTat": "",
+    "huongDan": "Tham gia m\u00EA cung 1 l\u1EA7n",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1623,
     "chinh": false,
     "ten": "NVTT: Ch\u0103m ch\u1EC9",
