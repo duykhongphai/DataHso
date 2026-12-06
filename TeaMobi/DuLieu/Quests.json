@@ -209,6 +209,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1624,
+    "chinh": false,
+    "ten": "NVTT: \u0110\u00E1nh boss 2",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 28,
+    "loiThoai": "1 Ti\u00EAu di\u1EC7t 1 Boss level",
+    "tomTat": "",
+    "huongDan": "Ti\u00EAu di\u1EC7t random 1 Boss level",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1625,
     "chinh": false,
     "ten": "NVTT: L\u00F4i \u0111\u00E0i",

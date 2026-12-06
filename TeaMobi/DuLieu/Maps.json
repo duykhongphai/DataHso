@@ -1764,8 +1764,8 @@
     "id": 1,
     "idMini": 1,
     "ten": "L\u00E0ng S\u00F3i Tr\u1EAFng",
-    "xNhanVat": 25,
-    "yNhanVat": 18,
+    "xNhanVat": 21,
+    "yNhanVat": 12,
     "rong": 44,
     "cao": 30,
     "boTile": 0,
@@ -3118,15 +3118,15 @@
         "ten": "Khu v\u01B0\u1EDDn"
       }
     ],
-    "khu": 0,
+    "khu": 2,
     "loai": 0
   },
   {
     "id": 33,
     "idMini": 33,
     "ten": "Th\u00E0nh Ph\u1ED1 Kho B\u00E1u",
-    "xNhanVat": 25,
-    "yNhanVat": 22,
+    "xNhanVat": 20,
+    "yNhanVat": 4,
     "rong": 40,
     "cao": 32,
     "boTile": 6,
