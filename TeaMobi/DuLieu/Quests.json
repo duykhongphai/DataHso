@@ -79,6 +79,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1601,
+    "chinh": false,
+    "ten": "NVTT: Thu th\u1EADp",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 11,
+    "loiThoai": "1 \u0110\u00E1nh qu\u00E1i trong khu m\u1ECF, thu th\u1EADp 20 ng\u1ECDc phong ma",
+    "tomTat": "",
+    "huongDan": "\u0110\u00E1nh qu\u00E1i trong khu m\u1ECF, thu th\u1EADp 20 ng\u1ECDc phong ma",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1603,
     "chinh": false,
     "ten": "NVTT: C\u01B0\u1EDDng ho\u00E1 2",
