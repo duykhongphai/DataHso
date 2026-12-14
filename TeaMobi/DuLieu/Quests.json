@@ -131,6 +131,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1608,
+    "chinh": false,
+    "ten": "NVTT: Ti\u00EAu x\u00E0i v\u00E0ng",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 14,
+    "loiThoai": "1 S\u1EED d\u1EE5ng 30.000 v\u00E0ng",
+    "tomTat": "",
+    "huongDan": "S\u1EED d\u1EE5ng 30.000 v\u00E0ng",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1611,
     "chinh": false,
     "ten": "NVTT: Ph\u00F3 b\u1EA3n",
@@ -153,6 +166,19 @@
     "loiThoai": "1 Ho\u00E0n th\u00E0nh chuy\u1EBFn bu\u00F4n h\u00E0ng 1 l\u1EA7n",
     "tomTat": "",
     "huongDan": "Ho\u00E0n th\u00E0nh chuy\u1EBFn bu\u00F4n h\u00E0ng 1 l\u1EA7n",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
+    "id": 1615,
+    "chinh": false,
+    "ten": "NVTT: M\u1EDF ly",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 20,
+    "loiThoai": "1 S\u1EED d\u1EE5ng 5 v\u00E9 m\u1EDF ly",
+    "tomTat": "",
+    "huongDan": "S\u1EED d\u1EE5ng 5 v\u00E9 m\u1EDF ly",
     "mucTieu": []
   },
   {
