@@ -1363,7 +1363,7 @@
     "moTa": "V\u1EADt ph\u1EA9m s\u1EF1 ki\u1EC7n noel",
     "loai": 19,
     "loaiTien": 1,
-    "coTheBan": 0,
+    "coTheBan": 1,
     "giaTri": 1,
     "coTheGiaoDich": false
   },
@@ -1507,7 +1507,7 @@
     "moTa": "T\u0103ng 40% DAM khi \u0111\u00E1nh, t\u0103ng t\u1ED1c \u0111\u1ED9 di chuy\u1EC3n th\u00EAm 2, t\u0103ng 10% gi\u00E1p",
     "loai": 44,
     "loaiTien": 1,
-    "coTheBan": 0,
+    "coTheBan": 1,
     "giaTri": 99,
     "coTheGiaoDich": false
   },

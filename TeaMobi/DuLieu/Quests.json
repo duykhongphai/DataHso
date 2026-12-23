@@ -222,6 +222,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1619,
+    "chinh": false,
+    "ten": "NVTT: R\u00E8n luy\u1EC7n",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 23,
+    "loiThoai": "1 Ti\u00EAu di\u1EC7t 500 qu\u00E1i \u002B- 5 level",
+    "tomTat": "",
+    "huongDan": "Ti\u00EAu di\u1EC7t 500 qu\u00E1i \u002B- 5 level",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1620,
     "chinh": false,
     "ten": "NVTT: R\u00EAu rao",
