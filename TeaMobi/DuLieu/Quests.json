@@ -209,6 +209,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1617,
+    "chinh": false,
+    "ten": "NVTT: B\u00E1n \u0111\u1ED3",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 22,
+    "loiThoai": "1 B\u00E1n b\u1EA5t k\u00EC 20 m\u00F3n trang b\u1ECB",
+    "tomTat": "",
+    "huongDan": "B\u00E1n b\u1EA5t k\u00EC 20 m\u00F3n trang b\u1ECB",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1618,
     "chinh": false,
     "ten": "NVTT: Ch\u1EEFa tr\u1ECB",
