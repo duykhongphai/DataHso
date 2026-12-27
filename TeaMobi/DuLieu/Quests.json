@@ -157,6 +157,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1610,
+    "chinh": false,
+    "ten": "NVTT: M\u1EDF r\u01B0\u01A1ng",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 16,
+    "loiThoai": "1 M\u1EDF 1 r\u01B0\u01A1ng may m\u1EAFn b\u1EA5t k\u00EC",
+    "tomTat": "",
+    "huongDan": "M\u1EDF 1 r\u01B0\u01A1ng may m\u1EAFn b\u1EA5t k\u00EC",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1611,
     "chinh": false,
     "ten": "NVTT: Ph\u00F3 b\u1EA3n",
