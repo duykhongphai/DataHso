@@ -196,6 +196,19 @@
   },
   {
     "trangThai": 0,
+    "id": 1614,
+    "chinh": false,
+    "ten": "NVTT: R\u00E8n luy\u1EC7n 2",
+    "loaiMucTieu": -1,
+    "npcGiao": -44,
+    "npcTra": 19,
+    "loiThoai": "1 Ch\u1EA1y 10.000 km",
+    "tomTat": "",
+    "huongDan": "Ch\u1EA1y 10.000 km",
+    "mucTieu": []
+  },
+  {
+    "trangThai": 0,
     "id": 1615,
     "chinh": false,
     "ten": "NVTT: M\u1EDF ly",
